@@ -1,37 +1,88 @@
-body{
- text-align: center;
- background-repeat: no-repeat;
- font-size: 2rem;   
-}
-.myDiv{
-    border: 2px solid;
-    border-radius: 5px;
-    position: absolute;
-    text-align: center;
-    align-items: center;
-    left: 450px;
-    width: 500px;
-    height: 300px;
-}
-#countLabel{
-    font-size: 7rem;
-    color: rgb(8, 8, 8);
-    align-items: center;
-    
 
-}
-button{
-    margin-top: 10vh;
-    font-size: 1.5rem;
-    font-weight: bold;
-    width: 120px;
-    height: 40px;
-    color: rgb(62, 2, 126);
-    border-color: rgba(0, 255, 4, 0.354);
-}
-.myDiv{
-    background-image: url(/img/Skyline-with-One-World-Trade-Center-Lower-Manhattan-New-York-City.webp);
-    background-repeat: no-repeat;
-    background-size: cover;
-}
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #f0f0f0;
+    }
 
+    .clock {
+        width: 320px;
+        height: 320px;
+        border: 8px solid #f7f3f3;
+        border-radius: 50%;
+        position: relative;
+        background-image: url(/img/lion.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .number {
+        position: absolute;
+        font-size: 20px;
+        font-weight: bold;
+        transform: translate(-50%, -50%);
+        color:rgb(237, 228, 228);
+    }
+
+    .hand {
+        position: absolute;
+        bottom: 50%;
+        left: 50%;
+        transform-origin: bottom;
+    }
+
+    .hour {
+        width: 6px;
+        height: 75px;
+        background: black;
+        margin-left: -3px;
+    }
+
+    .minute {
+        width: 4px;
+        height: 105px;
+        background: blue;
+        margin-left: -2px;
+    }
+
+    .second {
+        width: 2px;
+        height: 125px;
+        background: red;
+        margin-left: -1px;
+    }
+
+    .center {
+        width: 14px;
+        height: 14px;
+        background: black;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    #analogue{
+        position:absolute;
+        margin-top: -11vh;
+        margin-left: -7vh;
+
+    }
+
+    .clock-container{
+        border: 2px solid;
+        width: 500px;
+        height: 380px;
+        border-radius: 5%;
+        position: absolute;
+        margin-top: 20vh;
+        padding-left: 22vh;
+        align-content: center;
+        text-align: center;
+        align-items: center;
+        background-image: url(/img/aquatic.jpg);
+    }
