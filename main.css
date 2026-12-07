@@ -1,51 +1,36 @@
-body{
-    margin: 0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background-color: hsl(0, 0%, 95%);
-}
-#calculator{
-    font-family: Arial, sans-serif;
-    background-color: hsl(0, 0%, 15%);
-    border-radius: 15px;
-    max-width: 500px;
-    overflow: hidden;
-    margin-top: 12vh;
-}
+main{
+    text-align: center;
+    border: 1px solid;
+    height: 70vh;
+    width: 30%;
+    right: 500px;
+    position: absolute;
+    top: 10vh;
+    background-color: aquamarine;
+    border-radius: 7px;
 
-#keys{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
-    padding: 20px;
-    
+}
+label{
+    font-size: 2em;
 }
 button{
-    width: 100px;
-    height: 100px;
-    border-radius: 50px;
-    border: none;
-    background-color: hsl(0, 0%, 30%);
-    color: white;
-    font-size: 3rem;
-    font-weight: bold;
+    font-size: 1.75em;
+    border-color: beige;
+    border-radius: 2px solid;
     cursor: pointer;
 }
+
 button:hover{
-    background-color: hsl(0, 0%, 40%);
-}
-button:active{
-    background-color: hsl(0, 0%, 50%);
-}
-.operator-Btn{
-    background-color: hsl(35, 100%, 55%)
-}
-.operator-Btn:hover{
-    background-color: hsl(35, 100%, 65%)
-}
-.operator-Btn:active{
-    background-color: hsl(35, 100%, 75%)
+background-color: rgb(170, 203, 19);
 }
 
+#myTextBox{
+    border-radius: 7px;
+    font-size: 1.75em;
+    
+}
+#resultElement{
+    font-family: Verdana, sans-serif;
+    font-size: 2em;
+    color: red;
+}
